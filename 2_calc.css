@@ -1,0 +1,165 @@
+  body {
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background-color: rgb(226, 222, 222);
+      font-family: Arial, Helvetica, sans-serif;
+      font-size: 20px;
+      font-weight: bold;
+      color: black;
+      box-shadow: 2px 10px 18px red;
+      height: 50%;
+      display: inline-block;
+      justify-content: center;
+      align-items: center;
+      margin-left: 40%;
+      margin-top: 5%;
+      border-radius: 20px;
+
+  }
+
+  input {
+      margin-top: 50px;
+      border-radius: 10px;
+      border: 2px solid black;
+      padding: 5px;
+      background-color: white;
+      font-weight: bold;
+      color: black;
+      box-shadow: 5px 10px 10px 20px inset rgb(219, 120, 120);
+      margin-bottom: 20px;
+      width: 300px;
+      height: 40px;
+      text-align: right;
+      font-size: 20px;
+
+  }
+  #d1 {
+      width: 300px;
+      height: 40px;
+      text-align: right;
+      font-size: 20px;
+      font-weight: bold;
+      color: black;
+      background-color: white;
+      box-shadow: 2px 2px 5px grey;
+      border: 2px solid black;
+      border-radius: 10px;
+      padding: 5px;
+      margin-bottom: 20px;
+      margin-top: 20px;
+
+  }
+
+  button {
+      width: 70px;
+      height: 50px;
+      font-size: 20px;
+      font-weight: bold;
+      color: black;
+      margin: 5px;
+      border-radius: 10px;
+      cursor: pointer;
+      background-color: rgb(233, 172, 172);
+      border: 2px solid black;
+
+
+  }
+
+  button:hover {
+      background-color: rgb(151, 166, 173);
+      color: blue;
+      box-shadow: 5px 5px 2px rgb(4, 60, 214);
+      transform: scale(1.1);
+      transition: all 0.2s ease;
+
+  }
+
+  .cut {
+      background-color: red;
+      color: black;
+      padding-left: 20px;
+      margin-left: 50px;
+  }
+
+  .back {
+      background-color: red;
+      color: black;
+  }
+
+  .cut:hover {
+      background-color: darkred;
+      color: black;
+      transform: scale(1.1);
+      transition: all 0.2s ease;
+
+  }
+
+  .back:hover {
+      background-color: red;
+      color: black;
+      transform: scale(1.1);
+      transition: all 0.2s ease;
+  }
+    .plus {
+        background-color: orange;
+        color: black;
+    }
+    .plus:hover {
+        background-color: orange;
+        transform: scale(1.1);
+        transition: all 0.2s ease;
+    }
+    .minus {
+        color: black;
+        background-color: orange;
+    }
+    .minus:hover {
+        background-color: orange;
+        transform: scale(1.1);
+        color: blue;
+        transition: all 0.2s ease;
+    }
+    .multiply {
+        color: black;
+        background-color: orange;
+    }
+    .multiply:hover {
+        background-color: orange;
+        color: black;
+        color: blue;
+        transform: scale(1.1);
+        transition: all 0.2s ease;
+    }
+    .divide {
+        background-color: orange;
+        color: black;
+    }
+    .divide:hover {
+        background-color: orange;
+        color: blue;
+        transform: scale(1.1);
+        transition: all 0.2s ease;
+    }
+    .result {
+        background-color: orange;
+        color: black;
+    }
+    .result:hover {
+        background-color: orange;
+        color: blue;
+        transform: scale(1.1);
+        transition: all 0.2s ease;
+    }
+    .percent {
+        background-color: orange;
+        color: black;
+    }
+    .percent:hover {
+        background-color: orange;
+        color: blue;
+        transform: scale(1.1);
+        transition: all 0.2s ease;
+    }
+    
+

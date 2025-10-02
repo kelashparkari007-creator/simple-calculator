@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./2_calc.css">
+    <script>
+        function plus() {
+            a = document.getElementById("plus").value;
+            document.getElementById("d1").value += a;
+        }
+        function minus() {
+            a = document.getElementById("minus").value;
+            document.getElementById("d1").value += a;
+        }
+        function multiply() {
+            a = document.getElementById("multiply").value;
+            document.getElementById("d1").value += a;
+        }
+        function divide() {
+            a = document.getElementById("divide").value;
+            document.getElementById("d1").value += a;
+        }
+
+        function seven() {
+            a = document.getElementById("seven").value;
+            document.getElementById("d1").value += a;
+        }
+        function eight() {
+            a = document.getElementById("eight").value;
+            document.getElementById("d1").value += a;
+        }
+        function nine() {
+            a = document.getElementById("nine").value;
+            document.getElementById("d1").value += a;
+        }
+        function result() {
+            a = document.getElementById("d1").value;
+            b = eval(a);
+            document.getElementById("d1").value = b;
+        }
+
+
+        function four() {
+            a = document.getElementById("four").value;
+            document.getElementById("d1").value += a;
+        }
+        function five() {
+            a = document.getElementById("five").value;
+            document.getElementById("d1").value += a;
+        }
+        function six() {
+            a = document.getElementById("six").value;
+            document.getElementById("d1").value += a;
+        }
+        function percent() {
+            a = document.getElementById("percent").value;
+            document.getElementById("d1").value += a;
+        }
+        function one() {
+            a = document.getElementById("one").value;
+            document.getElementById("d1").value += a;
+        }
+        function two() {
+            a = document.getElementById("two").value;
+            document.getElementById("d1").value += a;
+        }
+        function three() {
+            a = document.getElementById("three").value;
+            document.getElementById("d1").value += a;
+        }
+        function backspace() {
+            a = document.getElementById("d1").value;
+            b = a.slice(0, -1);
+            document.getElementById("d1").value = b;
+        }
+        function cut() {
+            document.getElementById("d1").value = "";
+        }
+        function zero() {
+            a = document.getElementById("0").value;
+            document.getElementById("d1").value += a;
+        }
+        function point() {
+            a = document.getElementById(".").value;
+            document.getElementById("d1").value += a;
+        }
+
+
+
+
+    </script>
+</head>
+
+<body>
+    <input type="text" id="d1">
+    <br><br>
+    <button onclick="plus()" id="plus" class="plus" value="+">+</button>
+    <button onclick="minus()" id="minus" class="minus" value="-">-</button>
+    <button onclick="multiply()" id="multiply" class="multiply" value="*">*</button>
+    <button onclick="divide()" id="divide" class="divide" value="/">/</button>
+    <br><br>
+
+    <button onclick="seven()" id="seven" value="7">7</button>
+    <button onclick="eight()" id="eight" value="8">8</button>
+    <button onclick="nine()" id="nine" value="9">9</button>
+    <button onclick="result()" id="result" class="result" value="=">=</button>
+
+    <br><br>
+    <button onclick="four()" id="four" value="4">4</button>
+    <button onclick="five()" id="five" value="5">5</button>
+    <button onclick="six()" id="six" value="6">6</button>
+    <button onclick="percent()" id="percent" class="percent" value="%">%</button>
+
+    <br><br>
+    <button onclick="one()" id="one" value="1">1</button>
+    <button onclick="two()" id="two" value="2">2</button>
+    <button onclick="three()" id="three" value="3">3</button>
+    <button onclick="backspace()" class="back">X</button>
+    <br><br>
+    <button onclick="zero()" id="0" value="0">0</button>
+    <button onclick="point()" id="." value=".">.</button>
+
+    <button onclick="cut()" id="cut" class="cut" value="cut">C</button>
+
+</body>
+
+</html>
